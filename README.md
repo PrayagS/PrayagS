@@ -22,10 +22,10 @@
 ## :zap: Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#1353](https://github.com/gdh1995/vimium-c/issues/1353#issuecomment-6913745158) in [gdh1995/vimium-c](https://github.com/gdh1995/vimium-c)
-2. 🗣 Commented on [#10019](https://github.com/earendil-works/pi/issues/10019#issuecomment-6340498640) in [earendil-works/pi](https://github.com/earendil-works/pi)
-3. ❗ Opened issue [#102169](https://github.com/anthropics/claude-code/issues/102169) in [anthropics/claude-code](https://github.com/anthropics/claude-code)
-4. 🗣 Commented on [#10019](https://github.com/earendil-works/pi/issues/10019#issuecomment-6105688529) in [earendil-works/pi](https://github.com/earendil-works/pi)
+1. 🗣 Commented on [#6843](https://github.com/vectorize-io/hindsight/issues/6843#issuecomment-7262331777) in [vectorize-io/hindsight](https://github.com/vectorize-io/hindsight)
+2. 🗣 Commented on [#6843](https://github.com/vectorize-io/hindsight/issues/6843#issuecomment-7262233093) in [vectorize-io/hindsight](https://github.com/vectorize-io/hindsight)
+3. 🗣 Commented on [#6843](https://github.com/vectorize-io/hindsight/issues/6843#issuecomment-7262045932) in [vectorize-io/hindsight](https://github.com/vectorize-io/hindsight)
+4. 🗣 Commented on [#1353](https://github.com/gdh1995/vimium-c/issues/1353#issuecomment-6913745158) in [gdh1995/vimium-c](https://github.com/gdh1995/vimium-c)
 5. 🗣 Commented on [#235](https://github.com/grafana-toolbox/grafana-wtf/pull/235#issuecomment-5917173550) in [grafana-toolbox/grafana-wtf](https://github.com/grafana-toolbox/grafana-wtf)
 <!--END_SECTION:activity-->
 
