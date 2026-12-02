@@ -22,11 +22,11 @@
 ## :zap: Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#6843](https://github.com/hindsightai/hindsight/issues/6843#issuecomment-7262331777) in [hindsightai/hindsight](https://github.com/hindsightai/hindsight)
-2. 🗣 Commented on [#6843](https://github.com/hindsightai/hindsight/issues/6843#issuecomment-7262233093) in [hindsightai/hindsight](https://github.com/hindsightai/hindsight)
-3. 🗣 Commented on [#6843](https://github.com/hindsightai/hindsight/issues/6843#issuecomment-7262045932) in [hindsightai/hindsight](https://github.com/hindsightai/hindsight)
-4. 🗣 Commented on [#1353](https://github.com/gdh1995/vimium-c/issues/1353#issuecomment-6913745158) in [gdh1995/vimium-c](https://github.com/gdh1995/vimium-c)
-5. 🗣 Commented on [#235](https://github.com/grafana-toolbox/grafana-wtf/pull/235#issuecomment-5917173550) in [grafana-toolbox/grafana-wtf](https://github.com/grafana-toolbox/grafana-wtf)
+1. 🗣 Commented on [#1](https://github.com/PrayagS/rex-grapple/issues/1#issuecomment-7337668298) in [PrayagS/rex-grapple](https://github.com/PrayagS/rex-grapple)
+2. 🔒 Closed issue [#1](https://github.com/PrayagS/rex-grapple/issues/1) in [PrayagS/rex-grapple](https://github.com/PrayagS/rex-grapple)
+3. 🗣 Commented on [#1](https://github.com/PrayagS/rex-grapple/issues/1#issuecomment-7321377393) in [PrayagS/rex-grapple](https://github.com/PrayagS/rex-grapple)
+4. 🗣 Commented on [#1](https://github.com/PrayagS/rex-grapple/issues/1#issuecomment-7321343348) in [PrayagS/rex-grapple](https://github.com/PrayagS/rex-grapple)
+5. 🗣 Commented on [#6843](https://github.com/hindsightai/hindsight/issues/6843#issuecomment-7262331777) in [hindsightai/hindsight](https://github.com/hindsightai/hindsight)
 <!--END_SECTION:activity-->
 
 ## :memo: Todoist Stats
